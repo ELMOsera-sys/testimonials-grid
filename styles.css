@@ -1,0 +1,131 @@
+:root{
+    --purple-50: hsl(260, 100%, 95%);
+    --purple-300: hsl(264, 82%, 80%);
+    --purple-500: hsl(263, 55%, 52%);
+
+    --white: hsl(0, 0%, 100%);
+    --grey-100: hsl(214, 17%, 92%);
+    --grey-200: hsl(0, 0%, 81%);
+    --grey-400: hsl(224, 10%, 45%);
+    --grey-500: hsl(217, 19%, 35%);
+    --dark-blue: hsl(219, 29%, 14%);
+    --black: hsl(0, 0%, 7%);
+    --font-1: Barlow Semi Condensed, sans-serif;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: var(--font-1);
+    background-color: var(--purple-50);
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+main{
+    margin: 3rem;
+}
+section{
+    margin: 1rem auto;
+    padding: 3rem;
+    border-radius: 10px;
+}
+.card-profil{
+    display: grid;
+    grid-template-columns: 30% 70%;
+    grid-template-rows: auto auto;
+    grid-template-areas: 
+    "img-div name-div"
+    "img-div name-div"
+    ;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+.img-div{
+    grid-area: img-div;
+    width: 3rem;
+}
+.name-div{
+    grid-area: name-div;
+}
+.daniel-radius,.patrick-radius{
+    border:2px solid var(--purple-300);
+}
+img{
+    width: 100%;
+    border-radius: 50%;
+}
+.jonathan-radius{
+    border:1px solid var(--grey-200);
+    border-radius: 50%;
+}
+h2{
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+p{
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    line-height: 1.5rem;
+}
+.card-text{
+    margin-bottom: 1rem;
+}
+
+.daniel-section{
+    background-color: var(--purple-500);
+    color: var(--white);
+}
+.jonathan-section{
+    background-color: var(--grey-500);
+    color: var(--white);
+}
+.jeanette-section{
+    background-color: var(--white);
+    color: var(--grey-500);
+}
+.patrick-section{
+    background-color: var(--dark-blue);
+    color: var(--grey-200);
+}
+.kira-section{
+    background-color: var(--white);
+    color: var(--grey-500);
+}
+
+@media(min-width:600px){
+    main{
+        width: 80rem;
+        display:grid;
+        grid-template-columns: repeat(4, 25%);
+        grid-template-rows: repeat(2, auto);
+        grid-template-areas:
+        "daniel-section daniel-section jonathan-section kira-section"
+        "jeanette-section patrick-section patrick-section kira-section"
+        ;
+        gap: 1rem;
+        
+        margin: 0 auto;
+    }
+    .daniel-section{
+        grid-area: daniel-section;
+    }
+    .jonathan-section{
+        grid-area: jonathan-section;
+    }
+    .jeanette-section{
+        grid-area: jeanette-section;
+    }
+    .patrick-section{
+        grid-area: patrick-section;
+    }
+    .kira-section{
+        grid-area: kira-section;
+    }
+    
+    .daniel-profil, .patrick-profil{
+        width:50%;
+    }
+    
+}
